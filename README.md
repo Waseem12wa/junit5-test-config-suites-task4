@@ -8,6 +8,6 @@ This project demonstrates:
 
 ## Run
 - Full suite: `mvn test`
-- Fast tag only: `mvn -Dgroups=fast test`
-- Slow tag only: `mvn -Dgroups=slow test`
-- Integration tag only: `mvn -Dgroups=integration test`
+- Fast tag only: `mvn -Pfast-tests test`
+- Slow tag only: `mvn -Pslow-tests test`
+- Integration tag only: `mvn -Pintegration-tests test`

@@ -23,9 +23,9 @@
 `mvn test`
 
 ### 2) Individual group by tag
-`mvn -Dgroups=fast test`
-`mvn -Dgroups=slow test`
-`mvn -Dgroups=integration test`
+`mvn -Pfast-tests test`
+`mvn -Pslow-tests test`
+`mvn -Pintegration-tests test`
 
 ### 3) Run custom suite classes only
 `mvn -Dtest=FastSuite test`
@@ -33,4 +33,4 @@
 `mvn -Dtest=FullSuite test`
 
 ## Notes
-If your Maven setup ignores `-Dgroups`, use suite class execution (`-Dtest=...`) which is fully supported in this project.
+Tag-based group execution is wired through Maven profiles in `pom.xml` for reliable filtering.
